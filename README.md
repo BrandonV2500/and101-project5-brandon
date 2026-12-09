@@ -4,7 +4,7 @@ Submitted by: **Brandon Vargas**
 
 **CharacterExplorer** is an Android application that uses the Rick and Morty API to display characters with their images, names, species, and statuses, allowing users to browse through characters sequentially using the CodePath AsyncHTTPClient library.
 
-Time spent: **10** hours spent in total.
+Time spent: **2** hours spent in total.
 
 ## Application Features
 
