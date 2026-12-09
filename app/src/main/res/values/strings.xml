@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">CharacterExplorer</string>
+    <string name="character_explorer_title">CharacterExplorer</string>
+    <string name="character_image_desc">Character Image</string>
+    <string name="loading_name">Name: Loading...</string>
+    <string name="loading_species">Species: --</string>
+    <string name="loading_status">Status: --</string>
+    <string name="next_character">Next Character</string>
+    <string name="name_format">Name: %s</string>
+    <string name="species_format">Species: %s</string>
+    <string name="status_format">Status: %s</string>
+    <string name="failed_load_name">Name: Failed to load</string>
 </resources>

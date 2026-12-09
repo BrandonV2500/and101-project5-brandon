@@ -11,7 +11,7 @@
         android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="CharacterExplorer"
+        android:text="@string/character_explorer_title"
         android:textSize="28sp"
         android:textStyle="bold"
         android:textColor="#222222"
@@ -22,7 +22,7 @@
         android:layout_width="220dp"
         android:layout_height="220dp"
         android:scaleType="centerCrop"
-        android:contentDescription="Character Image"
+        android:contentDescription="@string/character_image_desc"
         android:background="#E0E0E0"
         android:layout_marginBottom="20dp" />
 
@@ -30,7 +30,7 @@
         android:id="@+id/tvName"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Name: Loading..."
+        android:text="@string/loading_name"
         android:textSize="20sp"
         android:textStyle="bold"
         android:textColor="#333333"
@@ -40,7 +40,7 @@
         android:id="@+id/tvSpecies"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Species: --"
+        android:text="@string/loading_species"
         android:textSize="16sp"
         android:textColor="#555555"
         android:layout_marginBottom="8dp" />
@@ -49,7 +49,7 @@
         android:id="@+id/tvStatus"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Status: --"
+        android:text="@string/loading_status"
         android:textSize="16sp"
         android:textColor="#555555"
         android:layout_marginBottom="24dp" />
@@ -58,7 +58,7 @@
         android:id="@+id/btnNext"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Next Character"
+        android:text="@string/next_character"
         android:textSize="16sp"
         android:padding="12dp" />
 

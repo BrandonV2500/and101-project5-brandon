@@ -43,9 +43,9 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun fetchCharacter(id: Int) {
-        tvName.text = "Name: Loading..."
-        tvSpecies.text = "Species: --"
-        tvStatus.text = "Status: --"
+        tvName.text = getString(R.string.loading_name)
+        tvSpecies.text = getString(R.string.loading_species)
+        tvStatus.text = getString(R.string.loading_status)
 
         val url = "https://rickandmortyapi.com/api/character/$id"
         client.get(url, object : JsonHttpResponseHandler() {
@@ -57,9 +57,9 @@ class MainActivity : AppCompatActivity() {
                     val status = jsonObject.optString("status", "Unknown")
                     val imageUrl = jsonObject.optString("image", "")
 
-                    tvName.text = "Name: $name"
-                    tvSpecies.text = "Species: $species"
-                    tvStatus.text = "Status: $status"
+                    tvName.text = getString(R.string.name_format, name)
+                    tvSpecies.text = getString(R.string.species_format, species)
+                    tvStatus.text = getString(R.string.status_format, status)
 
                     if (imageUrl.isNotEmpty()) {
                         Picasso.get()
@@ -84,9 +84,9 @@ class MainActivity : AppCompatActivity() {
             ) {
                 Log.e("MainActivity", "API request failed with status code $statusCode", throwable)
                 Toast.makeText(this@MainActivity, "Failed to load character (Error $statusCode)", Toast.LENGTH_SHORT).show()
-                tvName.text = "Name: Failed to load"
-                tvSpecies.text = "Species: --"
-                tvStatus.text = "Status: --"
+                tvName.text = getString(R.string.failed_load_name)
+                tvSpecies.text = getString(R.string.loading_species)
+                tvStatus.text = getString(R.string.loading_status)
                 ivCharacter.setImageResource(android.R.drawable.ic_menu_report_image)
             }
         })
